@@ -67,7 +67,7 @@ curl -X PUT http://localhost:8080/coffees/2 \
      -d '{"name":"Latte","price":50.0}'
 ```
 
-**6. ลบเมนู**
+**6. ลบเมนูออก**
 ```bash
 curl -X DELETE http://localhost:8080/coffees/3
 ```
