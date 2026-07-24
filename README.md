@@ -71,8 +71,3 @@ curl -X PUT http://localhost:8080/coffees/2 \
 ```bash
 curl -X DELETE http://localhost:8080/coffees/3
 ```
-
-**7. ทดสอบ id ที่ไม่มีอยู่จริง (404)**
-```bash
-curl -i http://localhost:8080/coffees/999
-```
